@@ -2,1057 +2,262 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="X-Content-Type-Options" content="nosniff">
-<title>BENIFER SECURIX | Cybersecurity Solutions & Services</title>
-
-<meta name="description" content="BENIFER SECURIX provides cybersecurity assessment, vulnerability testing, web application security testing, and practical security solutions to protect digital systems.">
-<meta property="og:title" content="BENIFER SECURIX | Cybersecurity Solutions & Services">
-<meta property="og:description" content="Practical cybersecurity assessment, vulnerability testing, web application security testing, and security solutions by BENIFER SECURIX.">
-<meta property="og:image" content="https://blacksparkle-benifer.github.io/benifer-securix-website/assets/logo.png">
-<meta property="og:url" content="https://blacksparkle-benifer.github.io/benifer-securix-website/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050b18">
+<title>BENIFER SECURIX | Cybersecurity, IT Support & Training</title>
+<meta name="description" content="BENIFER SECURIX offers practical cybersecurity assessments, IT support, programming and cybersecurity training. Secure Today. Stay Ahead.">
+<meta property="og:title" content="BENIFER SECURIX | Secure Today. Stay Ahead.">
+<meta property="og:description" content="Practical cybersecurity, IT support and technology training.">
+<meta property="og:image" content="assets/logo.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="BENIFER SECURIX">
-<link rel="canonical" href="https://blacksparkle-benifer.github.io/benifer-securix-website/">
 <link rel="icon" href="assets/logo.png">
-
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-html{
-    scroll-behavior:smooth;
-}
-
-body{
-    font-family:Arial, Helvetica, sans-serif;
-    background:#020b18;
-    color:#eaf4ff;
-    line-height:1.6;
-}
-
-a{
-    color:inherit;
-    text-decoration:none;
-}
-
-.container{
-    width:90%;
-    max-width:1180px;
-    margin:auto;
-}
-
-/* ================= HEADER ================= */
-
-header{
-    position:sticky;
-    top:0;
-    z-index:1000;
-    background:rgba(2,11,24,.94);
-    backdrop-filter:blur(15px);
-    border-bottom:1px solid rgba(0,170,255,.15);
-}
-
-.navbar{
-    height:72px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-}
-
-.logo-box{
-    width:175px;
-    height:55px;
-    display:flex;
-    align-items:center;
-}
-
-.logo-box img{
-    width:100%;
-    height:100%;
-    object-fit:contain;
-    display:block;
-}
-
-.nav-links{
-    display:flex;
-    align-items:center;
-    gap:32px;
-}
-
-.nav-links a{
-    font-size:13px;
-    color:#dce9f7;
-    transition:.3s;
-}
-
-.nav-links a:hover,
-.nav-links a.active{
-    color:#00b7ff;
-}
-
-.nav-links a.active{
-    border-bottom:2px solid #00b7ff;
-    padding-bottom:7px;
-}
-
-.nav-btn{
-    border:1px solid #008dca;
-    border-radius:25px;
-    padding:10px 20px;
-    color:#00b7ff !important;
-}
-
-/* ================= HERO ================= */
-
-.hero{
-    min-height:425px;
-    position:relative;
-    overflow:hidden;
-    display:flex;
-    align-items:center;
-    border-bottom:1px solid rgba(0,170,255,.12);
-
-    background:
-        radial-gradient(circle at 80% 50%,rgba(0,150,255,.20),transparent 25%),
-        radial-gradient(circle at 70% 80%,rgba(0,100,255,.13),transparent 35%),
-        linear-gradient(110deg,#020a16,#031225 55%,#020914);
-}
-
-.hero:after{
-    content:"";
-    position:absolute;
-    width:550px;
-    height:550px;
-    right:-100px;
-    top:-80px;
-    border-radius:50%;
-    border:1px solid rgba(0,174,255,.13);
-    box-shadow:
-        0 0 80px rgba(0,150,255,.10),
-        inset 0 0 80px rgba(0,150,255,.06);
-}
-
-.hero-content{
-    position:relative;
-    z-index:2;
-    width:55%;
-    padding:55px 0;
-}
-
-.hero-badge{
-    display:inline-block;
-    border:1px solid #006da8;
-    color:#54cfff;
-    border-radius:20px;
-    padding:7px 16px;
-    font-size:11px;
-    letter-spacing:1px;
-    margin-bottom:18px;
-    background:rgba(0,110,180,.08);
-}
-
-.hero-logo{
-    width:390px;
-    max-width:100%;
-    height:105px;
-    object-fit:contain;
-    object-position:left center;
-    display:block;
-    margin-bottom:5px;
-}
-
-.hero h1{
-    font-size:31px;
-    line-height:1.2;
-    margin-bottom:12px;
-}
-
-.hero h1 span{
-    color:#00aaff;
-}
-
-.hero p{
-    max-width:560px;
-    color:#a9bfd3;
-    font-size:14px;
-    margin-bottom:24px;
-}
-
-.hero-buttons{
-    display:flex;
-    gap:16px;
-    flex-wrap:wrap;
-}
-
-.btn{
-    padding:12px 20px;
-    border-radius:9px;
-    font-size:13px;
-    font-weight:bold;
-    transition:.3s;
-}
-
-.btn-primary{
-    background:linear-gradient(90deg,#00aeea,#008bd1);
-    color:#00111e;
-}
-
-.btn-secondary{
-    border:1px solid #0087c9;
-    color:#bdeaff;
-}
-
-.btn:hover{
-    transform:translateY(-2px);
-}
-
-/* cyber globe */
-
-.cyber-visual{
-    position:absolute;
-    right:5%;
-    width:420px;
-    height:360px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-}
-
-.globe{
-    width:285px;
-    height:285px;
-    border-radius:50%;
-    border:1px solid rgba(0,174,255,.35);
-    box-shadow:
-        0 0 50px rgba(0,157,255,.16),
-        inset 0 0 50px rgba(0,157,255,.08);
-    position:relative;
-    background:
-        repeating-linear-gradient(
-            0deg,
-            transparent 0px,
-            transparent 28px,
-            rgba(0,170,255,.10) 29px,
-            transparent 30px
-        ),
-        repeating-linear-gradient(
-            90deg,
-            transparent 0px,
-            transparent 28px,
-            rgba(0,170,255,.08) 29px,
-            transparent 30px
-        );
-}
-
-.globe:before,
-.globe:after{
-    content:"";
-    position:absolute;
-    inset:15px;
-    border:1px solid rgba(0,174,255,.22);
-    border-radius:50%;
-}
-
-.globe:after{
-    inset:45px;
-}
-
-.shield-center{
-    position:absolute;
-    z-index:3;
-    width:120px;
-    height:120px;
-    border:4px solid #009eff;
-    clip-path:polygon(50% 0,92% 18%,88% 70%,50% 100%,12% 70%,8% 18%);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:#00b7ff;
-    font-size:48px;
-    font-weight:900;
-    text-shadow:0 0 20px #008cff;
-    background:rgba(0,60,120,.18);
-    box-shadow:0 0 35px rgba(0,157,255,.45);
-}
-
-.cyber-ring{
-    position:absolute;
-    bottom:15px;
-    width:350px;
-    height:55px;
-    border:2px solid rgba(0,174,255,.45);
-    border-radius:50%;
-    box-shadow:0 0 35px rgba(0,174,255,.22);
-}
-
-/* ================= SECTION ================= */
-
-section{
-    padding:55px 0;
-    border-bottom:1px solid rgba(0,170,255,.10);
-}
-
-.section-label{
-    color:#00aaff;
-    font-size:10px;
-    font-weight:bold;
-    letter-spacing:1px;
-    margin-bottom:3px;
-}
-
-.section-title{
-    font-size:22px;
-    margin-bottom:4px;
-}
-
-.section-subtitle{
-    color:#9db5c9;
-    font-size:12px;
-    margin-bottom:25px;
-}
-
-/* ================= SERVICES ================= */
-
-.services-grid{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:16px;
-}
-
-.service-card{
-    min-height:180px;
-    padding:18px;
-    border:1px solid #075180;
-    border-radius:8px;
-    background:linear-gradient(
-        145deg,
-        rgba(0,67,110,.18),
-        rgba(1,15,30,.65)
-    );
-    transition:.3s;
-}
-
-.service-card:hover{
-    transform:translateY(-5px);
-    border-color:#00aaff;
-    box-shadow:0 10px 30px rgba(0,140,255,.10);
-}
-
-.icon{
-    width:38px;
-    height:38px;
-    border-radius:50%;
-    background:rgba(0,160,255,.13);
-    border:1px solid rgba(0,170,255,.30);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:#00b7ff;
-    font-size:18px;
-    margin-bottom:13px;
-}
-
-.service-card h3{
-    font-size:14px;
-    margin-bottom:7px;
-}
-
-.service-card p{
-    font-size:11px;
-    color:#a7bdd0;
-}
-
-/* ================= ABOUT ================= */
-
-.about-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:40px;
-    align-items:center;
-}
-
-.about-text p{
-    color:#a7bdd0;
-    font-size:12px;
-    margin-top:12px;
-}
-
-.vision{
-    border:1px solid #075180;
-    border-left:3px solid #00aaff;
-    border-radius:8px;
-    padding:25px;
-    background:linear-gradient(
-        145deg,
-        rgba(0,75,120,.18),
-        rgba(0,15,30,.6)
-    );
-}
-
-.vision h3{
-    color:#00b7ff;
-    font-size:16px;
-    margin-bottom:8px;
-}
-
-.vision p{
-    color:#a7bdd0;
-    font-size:12px;
-}
-
-/* ================= PROCESS ================= */
-
-.process{
-    display:grid;
-    grid-template-columns:repeat(5,1fr);
-    gap:10px;
-}
-
-.process-step{
-    position:relative;
-    padding:15px 5px;
-    text-align:left;
-}
-
-.step-number{
-    width:42px;
-    height:42px;
-    border:2px solid #005f9b;
-    border-radius:50%;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:#00aaff;
-    font-weight:bold;
-    margin-bottom:9px;
-    box-shadow:0 0 15px rgba(0,160,255,.10);
-}
-
-.process-step h4{
-    font-size:12px;
-    margin-bottom:3px;
-}
-
-.process-step p{
-    color:#8099ae;
-    font-size:9px;
-}
-
-.process-step:not(:last-child):after{
-    content:"›";
-    position:absolute;
-    right:-5px;
-    top:22px;
-    color:#008fd1;
-    font-size:25px;
-}
-
-/* ================= FOUNDER / CONTACT ================= */
-
-.founder-contact{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:45px;
-    align-items:center;
-}
-
-.founder-name{
-    font-size:20px;
-    margin-bottom:2px;
-}
-
-.founder-role{
-    color:#00aaff;
-    font-size:11px;
-    margin-bottom:12px;
-}
-
-.founder-text{
-    color:#91aabe;
-    font-size:11px;
-    max-width:400px;
-}
-
-.signature{
-    width:150px;
-    height:65px;
-    object-fit:contain;
-    margin-top:10px;
-}
-
-.contact-box h2{
-    font-size:16px;
-    margin-bottom:5px;
-}
-
-.contact-box p{
-    color:#91aabe;
-    font-size:11px;
-    margin-bottom:14px;
-}
-
-.contact-info{
-    display:flex;
-    flex-wrap:wrap;
-    gap:15px;
-    margin-bottom:18px;
-}
-
-.contact-info a{
-    color:#b7d5e9;
-    font-size:11px;
-}
-
-.contact-btn{
-    display:inline-block;
-    background:#00aeea;
-    color:#00111e;
-    padding:11px 17px;
-    border-radius:8px;
-    font-size:11px;
-    font-weight:bold;
-}
-
-/* ================= FOOTER ================= */
-
-footer{
-    padding:20px 0;
-    background:#010813;
-}
-
-.footer-content{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:20px;
-}
-
-.footer-logo{
-    width:130px;
-    height:45px;
-    object-fit:contain;
-}
-
-.footer-copy{
-    color:#71899d;
-    font-size:9px;
-}
-
-.footer-tag{
-    color:#00aaff;
-    font-size:10px;
-}
-
-/* ================= MOBILE ================= */
-
-@media(max-width:900px){
-
-    .nav-links{
-        display:none;
-    }
-
-    .navbar{
-        justify-content:center;
-    }
-
-    .hero{
-        min-height:auto;
-    }
-
-    .hero-content{
-        width:100%;
-        text-align:center;
-        padding:45px 0 30px;
-    }
-
-    .hero-logo{
-        margin:0 auto 8px;
-        width:310px;
-        height:85px;
-        object-position:center;
-    }
-
-    .hero p{
-        margin-left:auto;
-        margin-right:auto;
-    }
-
-    .hero-buttons{
-        justify-content:center;
-    }
-
-    .cyber-visual{
-        position:relative;
-        right:auto;
-        width:100%;
-        height:260px;
-        margin-top:-5px;
-    }
-
-    .globe{
-        width:220px;
-        height:220px;
-    }
-
-    .cyber-ring{
-        width:280px;
-    }
-
-    .services-grid{
-        grid-template-columns:1fr 1fr;
-    }
-
-    .about-grid,
-    .founder-contact{
-        grid-template-columns:1fr;
-        gap:25px;
-    }
-
-    .process{
-        grid-template-columns:1fr;
-    }
-
-    .process-step{
-        display:flex;
-        align-items:center;
-        gap:12px;
-    }
-
-    .step-number{
-        flex-shrink:0;
-        margin:0;
-    }
-
-    .process-step:not(:last-child):after{
-        display:none;
-    }
-
-    .footer-content{
-        flex-direction:column;
-        text-align:center;
-    }
-}
-
-@media(max-width:550px){
-
-    .logo-box{
-        width:155px;
-        height:50px;
-    }
-
-    .hero h1{
-        font-size:25px;
-    }
-
-    .hero-logo{
-        width:280px;
-        height:80px;
-    }
-
-    .services-grid{
-        grid-template-columns:1fr;
-    }
-
-    .container{
-        width:88%;
-    }
-
-    section{
-        padding:45px 0;
-    }
-}
+:root{--bg:#050a16;--panel:rgba(12,23,45,.78);--panel2:rgba(10,19,37,.92);--line:rgba(68,184,255,.22);--blue:#2477ff;--cyan:#27d4f2;--text:#f3f7ff;--muted:#a9b8d0;--gold:#a8eaff;--max:1180px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.65;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 12% 15%,rgba(21,104,255,.20),transparent 34%),radial-gradient(ellipse at 88% 32%,rgba(0,204,239,.13),transparent 32%),radial-gradient(ellipse at 50% 100%,rgba(48,38,145,.17),transparent 40%),#050a16}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.22;background-image:linear-gradient(rgba(73,152,231,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(73,152,231,.10) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 90%)}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:min(var(--max),calc(100% - 44px));margin-inline:auto}
+.topline{height:3px;background:linear-gradient(90deg,transparent,var(--blue),var(--cyan),transparent);box-shadow:0 0 18px #1c9eff}
+header{position:sticky;top:0;z-index:50;background:rgba(4,10,23,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(96,183,255,.16)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:12px;min-width:205px}
+.brand img{width:52px;height:52px;object-fit:contain}
+.brand strong{font-size:17px;letter-spacing:.08em;white-space:nowrap}
+.brand strong span{color:var(--cyan)}
+.links{display:flex;align-items:center;gap:27px}
+.links a{font-size:13px;color:#d6e2f5;transition:.25s}
+.links a:hover{color:var(--cyan)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;font-weight:750;letter-spacing:.04em;transition:.25s}
+.nav-cta{padding:11px 19px;border:1px solid rgba(48,205,244,.65);background:linear-gradient(120deg,rgba(36,119,255,.17),rgba(39,212,242,.12));box-shadow:0 0 22px rgba(27,152,255,.13);font-size:12px}
+.nav-cta:hover,.btn:hover{transform:translateY(-3px);box-shadow:0 10px 32px rgba(0,153,255,.25)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:9px 12px;font-size:20px}
+.hero{min-height:660px;display:grid;align-items:center;position:relative;padding:74px 0 80px;overflow:hidden}
+.hero:before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;right:-120px;top:10px;border:1px solid rgba(46,181,255,.18);box-shadow:inset 0 0 90px rgba(0,119,255,.09),0 0 100px rgba(0,119,255,.08);animation:orbit 26s linear infinite}
+.hero:after{content:"";position:absolute;width:430px;height:430px;border-radius:50%;right:-25px;top:105px;border:1px dashed rgba(39,212,242,.26);animation:orbit 38s linear infinite reverse}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:48px;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border:1px solid rgba(39,212,242,.28);border-radius:999px;background:rgba(7,29,55,.65);color:#a6eaff;font-size:11px;font-weight:750;letter-spacing:.14em;text-transform:uppercase}
+.pulse{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}
+.hero h1{font-size:clamp(42px,5.7vw,72px);line-height:1.06;letter-spacing:-.045em;margin:25px 0 20px;max-width:720px}
+.gradient-text{background:linear-gradient(90deg,#fff 0%,#8fdcff 42%,#3e83ff 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-copy{font-size:17px;color:var(--muted);max-width:610px;line-height:1.8}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.btn{padding:15px 23px;font-size:12px}
+.btn-primary{color:#02101c;background:linear-gradient(100deg,#2477ff,#22d3f1);box-shadow:0 0 28px rgba(30,157,255,.22)}
+.btn-ghost{border:1px solid rgba(138,196,255,.35);background:rgba(13,27,51,.65);color:#e6f4ff}
+.hero-art{min-height:430px;display:grid;place-items:center;position:relative}
+.logo-orbit{width:min(390px,90%);aspect-ratio:1;border-radius:36px;display:grid;place-items:center;position:relative;background:linear-gradient(145deg,rgba(34,76,140,.54),rgba(5,16,37,.84));border:1px solid rgba(126,207,255,.38);box-shadow:0 30px 90px rgba(0,0,0,.35),0 0 55px rgba(0,133,255,.19),inset 0 1px 0 rgba(255,255,255,.14);transform:perspective(900px) rotateY(-7deg) rotateX(3deg);animation:float 6s ease-in-out infinite}
+.logo-orbit:before{content:"";position:absolute;inset:14px;border:1px solid rgba(62,194,255,.22);border-radius:27px}
+.logo-orbit:after{content:"";position:absolute;width:75%;height:75%;border:1px dashed rgba(42,203,242,.25);border-radius:50%;animation:orbit 30s linear infinite}
+.logo-orbit img{width:78%;height:78%;object-fit:contain;position:relative;z-index:2;filter:drop-shadow(0 0 22px rgba(0,167,255,.25))}
+@keyframes float{50%{transform:perspective(900px) rotateY(7deg) rotateX(-2deg) translateY(-12px)}}
+.orbit-dot{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--cyan);box-shadow:0 0 22px 6px rgba(39,212,242,.5);top:9%;right:17%}
+.hero-note{position:absolute;bottom:2%;left:0;padding:13px 17px;border:1px solid var(--line);border-radius:14px;background:rgba(5,15,31,.8);backdrop-filter:blur(12px);color:#c5eaff;font-size:12px;box-shadow:0 10px 35px #0005}
+.trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px;max-width:600px}
+.trust-item{border-left:2px solid var(--cyan);padding:4px 12px;color:#b8c9df;font-size:12px}
+.trust-item b{display:block;color:white;font-size:15px}
+section{padding:92px 0;position:relative}
+.section-head{max-width:700px;margin-bottom:36px}
+.kicker{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.16;letter-spacing:-.03em;margin:10px 0 13px}
+.section-head p,.muted{color:var(--muted);font-size:15px;line-height:1.8}
+.center{text-align:center;margin-inline:auto}
+.center .section-head{margin-inline:auto}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{border:1px solid rgba(106,177,240,.19);border-radius:20px;background:linear-gradient(145deg,rgba(18,34,62,.88),rgba(6,14,29,.88));padding:26px;position:relative;overflow:hidden;transition:.3s;box-shadow:0 18px 50px rgba(0,0,0,.12)}
+.card:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent,rgba(38,184,255,.08),transparent);transform:translateX(-110%);transition:.6s}
+.card:hover{transform:translateY(-7px);border-color:rgba(39,212,242,.65);box-shadow:0 22px 55px rgba(0,111,255,.13)}
+.card:hover:before{transform:translateX(110%)}
+.iconbox{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(145deg,rgba(36,119,255,.22),rgba(39,212,242,.10));border:1px solid rgba(39,212,242,.3);font-size:22px;margin-bottom:20px}
+.card h3{font-size:18px;margin-bottom:10px}
+.card p{color:var(--muted);font-size:13px;line-height:1.8}
+.card .tag{display:inline-block;margin-top:17px;color:#8eeaff;font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center}
+.about-visual{min-height:330px;border-radius:26px;border:1px solid rgba(61,187,255,.3);background:radial-gradient(circle at 50% 40%,rgba(0,160,255,.23),transparent 50%),linear-gradient(145deg,#0d2346,#070d1b);display:grid;place-items:center;position:relative;overflow:hidden}
+.about-visual img{width:210px;height:210px;object-fit:contain;filter:drop-shadow(0 0 25px rgba(0,158,255,.25));z-index:1}
+.about-visual .ring{position:absolute;width:270px;height:270px;border:1px solid rgba(53,191,255,.28);border-radius:50%;box-shadow:0 0 60px rgba(0,150,255,.1)}
+.about-copy p{color:var(--muted);font-size:14px;margin:14px 0;line-height:1.9}
+.pill-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:23px}
+.pill{padding:8px 12px;border:1px solid rgba(74,174,255,.25);border-radius:999px;background:rgba(11,33,61,.7);font-size:11px;color:#c6eaff}
+.process{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}
+.process .card{padding:21px}
+.num{font-size:12px;color:var(--cyan);letter-spacing:.15em;font-weight:900}
+.process h3{font-size:15px;margin:10px 0 7px}
+.process p{font-size:12px;color:var(--muted)}
+.founder-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center;padding:32px;border:1px solid rgba(79,177,255,.24);border-radius:28px;background:linear-gradient(120deg,rgba(12,30,58,.95),rgba(5,13,27,.9));box-shadow:0 30px 80px rgba(0,0,0,.22)}
+.founder-photo-frame{width:100%;max-width:330px;margin:auto;aspect-ratio:4/5;border-radius:22px;overflow:hidden;border:1px solid rgba(52,209,244,.45);box-shadow:0 0 45px rgba(0,137,255,.17);position:relative}
+.founder-photo-frame:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 65%,rgba(4,12,26,.3))}
+.founder-photo{width:100%;height:100%;object-fit:cover;object-position:center 28%}
+.founder-copy h2{margin:8px 0 4px}
+.role{color:var(--cyan);font-size:13px;font-weight:750;margin-bottom:17px}
+.founder-copy p{color:var(--muted);font-size:14px;line-height:1.9;max-width:650px}
+.signature{width:125px;height:70px;object-fit:contain;object-position:left center;margin-top:17px;opacity:.9}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:start}
+.contact-list{display:grid;gap:12px;margin-top:25px}
+.contact-link{padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:rgba(10,24,46,.7);color:#d8eaff;font-size:13px;overflow-wrap:anywhere}
+.contact-link small{display:block;color:#7f9ab8;font-size:10px;letter-spacing:.15em;margin-bottom:4px}
+.form-card{padding:28px;border-radius:22px;border:1px solid rgba(80,181,255,.25);background:linear-gradient(145deg,rgba(16,31,56,.94),rgba(5,13,26,.96));box-shadow:0 25px 65px rgba(0,0,0,.22)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:11px;color:#bdd0e8;margin-bottom:6px}
+input,select,textarea{width:100%;padding:13px 14px;color:#f4f8ff;background:#09162b;border:1px solid rgba(127,174,220,.23);border-radius:11px;font:inherit;font-size:13px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(39,212,242,.09)}
+textarea{min-height:125px;resize:vertical}
+.full{grid-column:1/-1}
+.form-submit{border:0;cursor:pointer;width:100%;margin-top:16px}
+.form-note{font-size:10px;color:#8198b5;margin-top:12px}
+footer{border-top:1px solid rgba(75,165,255,.16);padding:27px 0;background:rgba(2,7,16,.78)}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.footer-brand{display:flex;align-items:center;gap:10px}
+.footer-brand img{width:42px;height:42px;object-fit:contain}
+.footer-brand b{font-size:12px;letter-spacing:.1em}
+.footer-brand span,.copyright{color:#8195af;font-size:11px}
+.social{display:flex;gap:16px;color:#b7d4ef;font-size:12px}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media(max-width:900px){.links{display:none;position:absolute;top:78px;left:0;right:0;padding:20px 24px 24px;background:rgba(4,10,23,.98);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.links.open{display:flex}.menu-btn{display:block}.nav-cta{margin-left:auto}.hero-grid{grid-template-columns:1fr;gap:12px}.hero{padding:60px 0}.hero-art{min-height:360px}.hero:before{right:-270px}.hero:after{right:-180px}.services{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}.founder-wrap{grid-template-columns:.8fr 1.2fr;gap:30px}.contact-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.container{width:min(100% - 32px,var(--max))}.nav{height:68px}.brand{min-width:0;gap:8px}.brand img{width:43px;height:43px}.brand strong{font-size:12px}.nav-cta{font-size:10px;padding:9px 12px}.links{top:68px}.hero{padding:48px 0 55px;min-height:auto}.hero h1{font-size:43px}.hero-copy{font-size:14px}.hero-art{min-height:290px}.logo-orbit{width:275px;border-radius:28px}.hero-note{font-size:10px;bottom:0}.trust-row{gap:6px}.trust-item{font-size:10px;padding:4px 8px}.trust-item b{font-size:12px}section{padding:68px 0}.services{grid-template-columns:1fr}.split{grid-template-columns:1fr;gap:28px}.about-visual{min-height:260px}.process{grid-template-columns:1fr}.founder-wrap{grid-template-columns:1fr;padding:20px;gap:25px}.founder-photo-frame{max-width:260px}.contact-grid{gap:22px}.form-card{padding:19px}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.footer-inner{flex-direction:column;text-align:center}.social{justify-content:center}}
 </style>
 </head>
-
 <body>
-
-<!-- HEADER -->
+<div class="topline"></div>
 <header>
-    <div class="container navbar">
-
-        <a href="#home" class="logo-box">
-            <img src="assets/logo.png" alt="BENIFER SECURIX Logo">
-        </a>
-
-        <nav class="nav-links">
-            <a href="#home" class="active">Home</a>
-            <a href="#services">Services</a>
-            <a href="#about">About</a>
-            <a href="#process">Process</a>
-            <a href="#founder">Founder</a>
-            <a href="#contact">Contact</a>
-            <a href="#contact" class="nav-btn">↗ Get In Touch</a>
-        </nav>
-
-    </div>
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="BENIFER SECURIX home">
+      <img src="assets/logo.png" alt="BENIFER SECURIX logo">
+      <strong>BENIFER <span>SECURIX</span></strong>
+    </a>
+    <nav class="links" id="site-nav">
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#process">Our Process</a><a href="#founder">Founder</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">GET A QUOTE&nbsp; ↗</a>
+    <button class="menu-btn" id="menu-btn" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </div>
 </header>
 
-
-<!-- HERO -->
+<main>
 <section class="hero" id="home">
-
-    <div class="container">
-
-        <div class="hero-content">
-
-            <div class="hero-badge">
-                CYBERSECURITY &nbsp;•&nbsp; DIGITAL DEFENSE &nbsp;•&nbsp; SECURITY SOLUTIONS
-            </div>
-
-            <img
-                src="assets/logo.png"
-                alt="BENIFER SECURIX"
-                class="hero-logo"
-            >
-
-            <h1>
-                Secure Today. <span>Stay Ahead.</span>
-            </h1>
-
-            <p>
-                Practical cybersecurity assessment, vulnerability testing and
-                security solutions designed to help businesses identify
-                weaknesses and strengthen their digital security.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#contact" class="btn btn-primary">
-                    🛡 Request Security Assessment
-                </a>
-
-                <a href="#services" class="btn btn-secondary">
-                    Explore Services →
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cyber-visual">
-            <div class="globe"></div>
-            <div class="shield-center">B</div>
-            <div class="cyber-ring"></div>
-        </div>
-
-    </div>
-
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow"><i class="pulse"></i> CYBERSECURITY · IT SUPPORT · TRAINING</div>
+   <h1>Secure Today.<br><span class="gradient-text">Stay Ahead.</span></h1>
+   <p class="hero-copy">Practical cybersecurity guidance, technology support and hands-on learning to help individuals and growing businesses move forward with confidence.</p>
+   <div class="actions">
+    <a class="btn btn-primary" href="#contact">✦ START A PROJECT</a>
+    <a class="btn btn-ghost" href="#services">EXPLORE SERVICES&nbsp; →</a>
+   </div>
+   <div class="trust-row">
+    <div class="trust-item"><b>Practical</b>Real-world guidance</div>
+    <div class="trust-item"><b>Responsible</b>Authorized work only</div>
+    <div class="trust-item"><b>Accessible</b>Clear communication</div>
+   </div>
+  </div>
+  <div class="hero-art">
+   <div class="logo-orbit"><span class="orbit-dot"></span><img src="assets/logo.png" alt="BENIFER SECURIX emblem"></div>
+   <div class="hero-note">🔐 Learn&nbsp; · &nbsp;Build&nbsp; · &nbsp;Secure</div>
+  </div>
+ </div>
 </section>
 
-
-<!-- SERVICES -->
 <section id="services">
-
-    <div class="container">
-
-        <div class="section-label">OUR SERVICES</div>
-
-        <h2 class="section-title">
-            Cybersecurity Services
-        </h2>
-
-        <p class="section-subtitle">
-            Practical security services for businesses and organizations.
-        </p>
-
-        <div class="services-grid">
-
-            <div class="service-card">
-                <div class="icon">🛡</div>
-                <h3>Website Security Assessment</h3>
-                <p>
-                    Authorized assessment of websites and web applications
-                    to identify common security weaknesses and configuration issues.
-                </p>
-            </div>
-
-            <div class="service-card">
-                <div class="icon">◎</div>
-                <h3>Network Security Assessment</h3>
-                <p>
-                    Authorized network discovery, service review and basic
-                    security assessment within a defined scope.
-                </p>
-            </div>
-
-            <div class="service-card">
-                <div class="icon">⌕</div>
-                <h3>Vulnerability Assessment</h3>
-                <p>
-                    Identification and documentation of security vulnerabilities
-                    with practical remediation guidance.
-                </p>
-            </div>
-
-            <div class="service-card">
-                <div class="icon">▤</div>
-                <h3>Security Reporting</h3>
-                <p>
-                    Professional reports containing scope, findings, evidence,
-                    impact and recommended corrective actions.
-                </p>
-            </div>
-
-        </div>
-
-    </div>
-
+ <div class="container">
+  <div class="section-head reveal"><div class="kicker">WHAT WE DO</div><h2>Technology that works.<br><span class="gradient-text">Security that matters.</span></h2><p>Focused services with clear scope, practical delivery and honest communication.</p></div>
+  <div class="services">
+   <article class="card reveal"><div class="iconbox">⌘</div><h3>Website &amp; Application Security</h3><p>Authorized reviews of websites and web applications to identify common security weaknesses and configuration issues.</p><span class="tag">Security assessment</span></article>
+   <article class="card reveal"><div class="iconbox">◉</div><h3>Vulnerability Assessment</h3><p>Scoped vulnerability identification with findings documented clearly and practical remediation guidance.</p><span class="tag">Authorized testing</span></article>
+   <article class="card reveal"><div class="iconbox">⌁</div><h3>Network Security Review</h3><p>Basic network discovery, service review and security checks within an agreed and authorized scope.</p><span class="tag">Network security</span></article>
+   <article class="card reveal"><div class="iconbox">⚙</div><h3>IT Support &amp; Troubleshooting</h3><p>Help with desktop and laptop troubleshooting, software installation, setup and routine maintenance.</p><span class="tag">IT support</span></article>
+   <article class="card reveal"><div class="iconbox">⌨</div><h3>Programming &amp; IT Training</h3><p>Beginner-friendly practical learning in C programming and selected IT and cybersecurity fundamentals.</p><span class="tag">Learn by doing</span></article>
+   <article class="card reveal"><div class="iconbox">▤</div><h3>Security Reporting &amp; Guidance</h3><p>Understand assessment results through structured findings, evidence, impact descriptions and suggested next steps.</p><span class="tag">Clear deliverables</span></article>
+  </div>
+ </div>
 </section>
 
-
-<!-- ABOUT -->
 <section id="about">
-
-    <div class="container about-grid">
-
-        <div class="about-text">
-
-            <div class="section-label">ABOUT US</div>
-
-            <h2 class="section-title">
-                About BENIFER SECURIX
-            </h2>
-
-            <p>
-                BENIFER SECURIX is a cybersecurity-focused startup dedicated
-                to helping businesses understand and strengthen their digital security.
-            </p>
-
-            <p>
-                We focus on practical security assessment, vulnerability
-                identification, authorized security testing and clear reporting.
-            </p>
-
-        </div>
-
-        <div class="vision">
-
-            <h3>◉ &nbsp; Our Vision</h3>
-
-            <p>
-                To make practical cybersecurity more accessible to growing
-                businesses through ethical testing, clear communication and
-                actionable security guidance.
-            </p>
-
-        </div>
-
-    </div>
-
+ <div class="container split">
+  <div class="about-visual reveal"><div class="ring"></div><img src="assets/logo.png" alt="BENIFER SECURIX shield logo"></div>
+  <div class="about-copy reveal"><div class="kicker">ABOUT BENIFER SECURIX</div><h2>Practical technology.<br><span class="gradient-text">A safer digital future.</span></h2>
+   <p>BENIFER SECURIX is an emerging IT and cybersecurity initiative focused on practical security awareness, scoped assessments, technical support and skills development.</p>
+   <p>We believe good technology should be understandable. We work to explain requirements clearly, agree on the scope before starting, and provide useful guidance that people can act on.</p>
+   <div class="pill-row"><span class="pill">Ethical &amp; authorized work</span><span class="pill">Practical learning</span><span class="pill">Clear reporting</span></div>
+  </div>
+ </div>
 </section>
 
-
-<!-- PROCESS -->
 <section id="process">
-
-    <div class="container">
-
-        <div class="section-label">OUR PROCESS</div>
-
-        <h2 class="section-title">
-            Our Security Process
-        </h2>
-
-        <p class="section-subtitle">
-            Every assessment begins with authorization and a clearly defined scope.
-        </p>
-
-        <div class="process">
-
-            <div class="process-step">
-                <div class="step-number">01</div>
-                <div>
-                    <h4>Scope</h4>
-                    <p>Define targets, systems and boundaries.</p>
-                </div>
-            </div>
-
-            <div class="process-step">
-                <div class="step-number">02</div>
-                <div>
-                    <h4>Authorize</h4>
-                    <p>Confirm written testing permission.</p>
-                </div>
-            </div>
-
-            <div class="process-step">
-                <div class="step-number">03</div>
-                <div>
-                    <h4>Assess</h4>
-                    <p>Perform authorized security testing.</p>
-                </div>
-            </div>
-
-            <div class="process-step">
-                <div class="step-number">04</div>
-                <div>
-                    <h4>Report</h4>
-                    <p>Document findings and recommendations.</p>
-                </div>
-            </div>
-
-            <div class="process-step">
-                <div class="step-number">05</div>
-                <div>
-                    <h4>Retest</h4>
-                    <p>Verify remediation when requested.</p>
-                </div>
-            </div>
-
-        </div>
-
-    </div>
-
+ <div class="container">
+  <div class="section-head center reveal"><div class="kicker">HOW WE WORK</div><h2>A clear process.<br><span class="gradient-text">No unnecessary complexity.</span></h2><p>For security assessment requests, each engagement starts with permission and a defined scope.</p></div>
+  <div class="process">
+   <article class="card reveal"><div class="num">01 / DISCOVER</div><h3>Understand</h3><p>Discuss your requirement and intended outcome.</p></article>
+   <article class="card reveal"><div class="num">02 / DEFINE</div><h3>Set the scope</h3><p>Agree on targets, boundaries, timeline and deliverables.</p></article>
+   <article class="card reveal"><div class="num">03 / CONFIRM</div><h3>Get authorization</h3><p>Confirm ownership or written permission before testing.</p></article>
+   <article class="card reveal"><div class="num">04 / DELIVER</div><h3>Do the work</h3><p>Complete the agreed work and communicate progress.</p></article>
+   <article class="card reveal"><div class="num">05 / SUPPORT</div><h3>Explain next steps</h3><p>Share findings or guidance and discuss follow-up if needed.</p></article>
+  </div>
+ </div>
 </section>
 
-
-<!-- FOUNDER + CONTACT -->
 <section id="founder">
-
-    <div class="container founder-contact">
-
-        <div>
-
-            <div class="section-label">FOUNDER</div>
-
-            <h2 class="founder-name">
-                Benifer V
-            </h2>
-
-            <div class="founder-role">
-                Founder — BENIFER SECURIX
-            </div>
-
-            <p class="founder-text">
-                Founder of BENIFER SECURIX, focused on cybersecurity
-                assessment, security testing and practical defense solutions.
-            </p>
-
-            <img
-                src="assets/signature.png"
-                alt="Benifer Signature"
-                class="signature"
-            >
-
-        </div>
-
-
-        <div class="contact-box" id="contact">
-
-            <div class="section-label">GET IN TOUCH</div>
-
-            <h2>Let's Secure Your Business</h2>
-
-            <p>
-                Tell us what you need assessed and we will discuss the scope
-                and next steps.
-            </p>
-
-            <div class="contact-info">
-
-                <a href="mailto:benifersecurix@gmail.com">
-                    ✉ benifersecurix@gmail.com
-                </a>
-
-                <a href="tel:+918754314855">
-                    ☎ +91 87543 14855
-                </a>
-
-            </div>
-
-            <a
-                href="mailto:benifersecurix@gmail.com"
-                class="contact-btn"
-            >
-                
-            </a>
-
-        </div>
-
-    </div>
-
+ <div class="container founder-wrap reveal">
+  <div class="founder-photo-frame"><img class="founder-photo" src="assets/founder-benifer.jpg" alt="Benifer V, Founder of BENIFER SECURIX" loading="lazy"></div>
+  <div class="founder-copy"><div class="kicker">MEET THE FOUNDER</div><h2>Benifer V</h2><div class="role">Founder · BENIFER SECURIX</div>
+   <p>Building BENIFER SECURIX around practical technology, cybersecurity learning and responsible digital security. The focus is on understanding each requirement, working within an agreed scope and making technical concepts easier to use.</p>
+   <p>For project enquiries, training details or IT support, reach out through the contact options below.</p>
+   <img class="signature" src="assets/signature.png" alt="Benifer signature" loading="lazy">
+  </div>
+ </div>
 </section>
 
-
-<!-- FOOTER -->
-<footer>
-
-    <div class="container footer-content">
-<form action="https://formsubmit.co/benifersecurix@gmail.com" method="POST">
-
-    <input type="hidden"
-           name="_subject"
-           value="New BENIFER SECURIX Security Assessment Request">
-
-    <input type="hidden"
-           name="_captcha"
-           value="false">
-
-    <input type="text"
-           name="name"
-           placeholder="Full Name"
-           required>
-
-    <input type="email"
-           name="email"
-           placeholder="Email Address"
-           required>
-
-    <input type="tel"
-           name="phone"
-           placeholder="Phone Number"
-           required>
-
-    <input type="text"
-           name="company"
-           placeholder="Company / Organization">
-
-    <select name="service" required>
-        <option value="">Select a Service</option>
-        <option value="Website Security Assessment">
-            Website Security Assessment
-        </option>
-        <option value="Network Security Assessment">
-            Network Security Assessment
-        </option>
-        <option value="Vulnerability Assessment">
-            Vulnerability Assessment
-        </option>
-        <option value="Security Reporting">
-            Security Reporting
-        </option>
-    </select>
-
-    <textarea name="message"
-              placeholder="Tell us about your security requirement"
-              rows="5"
-              required></textarea>
-
-    <button type="submit" class="btn btn-primary">
-        Request Security Assessment
-    </button>
-
-</form>
-        <img
-            src="assets/logo.png"
-            alt="BENIFER SECURIX"
-            class="footer-logo"
-        >
-
-        <div class="footer-copy">
-            © 2026 BENIFER SECURIX. All Rights Reserved.
-        </div>
-
-        <div class="footer-tag">
-            Secure Today. Stronger Tomorrow.
-        </div>
-
+<section id="contact">
+ <div class="container">
+  <div class="section-head reveal"><div class="kicker">LET'S TALK</div><h2>Have a project in mind?<br><span class="gradient-text">Let's make it happen.</span></h2><p>Share a few details. We will review your request and get back to you.</p></div>
+  <div class="contact-grid">
+   <div class="reveal">
+    <div class="contact-list">
+     <a class="contact-link" href="https://wa.me/918754314855" target="_blank" rel="noopener"><small>WHATSAPP / PHONE</small>+91 87543 14855&nbsp; ↗</a>
+     <a class="contact-link" href="mailto:benifersecurix@gmail.com"><small>EMAIL</small>benifersecurix@gmail.com</a>
+     <a class="contact-link" href="https://benifer-securix-website.vbenifer5.workers.dev/" target="_blank" rel="noopener"><small>WEBSITE</small>benifer-securix-website.vbenifer5.workers.dev</a>
     </div>
-
-</footer>
-
-
+   </div>
+   <div class="form-card reveal">
+    <form action="https://formsubmit.co/benifersecurix@gmail.com" method="POST">
+     <input type="hidden" name="_subject" value="New BENIFER SECURIX Website Enquiry">
+     <input type="hidden" name="_captcha" value="false">
+     <input type="hidden" name="_template" value="table">
+     <div class="form-grid">
+      <div><label for="name">Your name *</label><input id="name" type="text" name="name" placeholder="Full name" required></div>
+      <div><label for="email">Email address *</label><input id="email" type="email" name="email" placeholder="name@example.com" required></div>
+      <div><label for="phone">Phone / WhatsApp *</label><input id="phone" type="tel" name="phone" placeholder="+91 ..." required></div>
+      <div><label for="company">Company / Institution</label><input id="company" type="text" name="company" placeholder="Optional"></div>
+      <div class="full"><label for="service">What do you need? *</label><select id="service" name="service" required>
+       <option value="">Choose a service</option>
+       <option>Website Security Assessment</option><option>Vulnerability Assessment</option><option>Network Security Review</option><option>IT Support &amp; Troubleshooting</option><option>Programming &amp; IT Training</option><option>Security Reporting &amp; Guidance</option><option>Other Project Enquiry</option>
+      </select></div>
+      <div class="full"><label for="message">Project details *</label><textarea id="message" name="message" placeholder="Tell us what you need..." required></textarea></div>
+     </div>
+     <button class="btn btn-primary form-submit" type="submit">SEND ENQUIRY&nbsp; ↗</button>
+     <p class="form-note">For security testing, please do not send passwords or confidential access details through this form. Testing begins only after authorization and scope confirmation.</p>
+    </form>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="container footer-inner">
+ <div class="footer-brand"><img src="assets/logo.png" alt=""><div><b>BENIFER SECURIX</b><br><span>Secure Today. Stay Ahead.</span></div></div>
+ <div class="social"><a href="#home">Back to top ↑</a><a href="mailto:benifersecurix@gmail.com">Email us</a></div>
+ <div class="copyright">© 2026 BENIFER SECURIX. All rights reserved.</div>
+</div></footer>
+<script>
+const menu=document.getElementById('menu-btn'),nav=document.getElementById('site-nav');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'✕':'☰';});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰';}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
 </body>
 </html>
