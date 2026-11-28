@@ -1,20 +1,18 @@
-BENIFER SECURIX – Premium Website Refresh (Free Static Website)
+BENIFER SECURIX — Cinematic Premium Website
+=============================================
 
 Files:
-- index.html: redesigned responsive single-page website
-- assets/logo.png: existing brand logo retained
-- assets/signature.png: existing signature retained
-- assets/founder-benifer.jpg: user-provided founder photo
-- google verification / robots / sitemap files retained where present
-
-No paid libraries, fonts, images, frameworks, or scripts are used.
-The enquiry form continues to use the existing FormSubmit email endpoint:
-https://formsubmit.co/benifersecurix@gmail.com
+- index.html: responsive single-page website
+- assets/logo.png: original company logo
+- assets/founder-benifer.jpg: founder photo
+- assets/signature.png: founder signature
+- robots.txt, sitemap.xml and Google verification file: retained from supplied project
 
 Before publishing:
-1. Open index.html locally and test mobile + desktop layouts.
-2. Submit a test enquiry. FormSubmit may require first-time email activation/confirmation.
-3. Check all brand details and phone/email.
-4. Deploy by uploading the contents of this folder to the existing static hosting project/repository. Keep a backup of the current live site first.
+1. Open index.html locally and review all content and images.
+2. Test the enquiry form. It uses FormSubmit (third-party form service) and may require email activation/verification on first use.
+3. Confirm every listed service is currently available and within your capability before publishing.
+4. Replace the sitemap URL with the final custom domain after the domain is connected.
+5. Publish to GitHub Pages or Cloudflare Pages only after review.
 
-Note: this is a static website. The form relies on FormSubmit's free service and its current terms/limits.
+No paid libraries or build step are required. Google Fonts is loaded from Google Fonts; if unavailable, system sans-serif fonts are used.
