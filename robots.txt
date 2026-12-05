@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://blacksparkle-benifer.github.io/benifer-securix-website/sitemap.xml
+Sitemap: https://benifersecurix.in/sitemap.xml
