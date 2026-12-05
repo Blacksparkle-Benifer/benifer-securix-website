@@ -3,3 +3,36 @@
 @media(max-width:900px){.links{display:none;position:absolute;top:78px;left:0;right:0;background:#071020;padding:22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.navbtn{display:none}.hero-grid,.split{grid-template-columns:1fr}.hero{padding:70px 0}.hero-art{max-width:520px;margin:auto}.grid{grid-template-columns:repeat(2,1fr)}.footgrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.wrap{width:min(100% - 30px,var(--max))}.nav{height:68px}.brand{font-size:15px}.brand img{width:36px;height:36px}.links{top:68px}.hero{min-height:auto;padding:65px 0}.hero h1{font-size:43px}.lead{font-size:15px}.hero:after{background:linear-gradient(90deg,rgba(5,9,20,.95),rgba(5,9,20,.7)),url('assets/hero-cyber.png') center/cover}.stats{gap:20px}.section{padding:65px 0}.grid,.service-row,.gallery{grid-template-columns:1fr}.service{grid-template-columns:60px 1fr;gap:13px}.service .icon{width:54px;height:54px}.visual img{height:260px}.banner{padding:28px;display:block}.banner .btn{margin-top:20px}.footgrid{grid-template-columns:1fr 1fr;gap:20px}.copyright{display:block}.page-hero{padding:65px 0 45px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Animated Benifer V brand mark */
+.brand-mark{width:46px;height:46px;display:grid;place-items:center;position:relative;isolation:isolate;flex:0 0 46px}
+.brand-mark:before,.brand-mark:after{content:"";position:absolute;inset:1px;border:1px solid rgba(73,184,255,.55);border-radius:13px;transform:rotate(45deg);animation:brandOrbit 8s linear infinite;box-shadow:0 0 18px rgba(73,184,255,.18)}
+.brand-mark:after{inset:6px;border-color:rgba(93,240,229,.55);border-radius:10px;transform:rotate(-45deg);animation-direction:reverse;animation-duration:6s}
+.brand-mark i{position:absolute;inset:-4px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 65%,rgba(93,240,229,.5),transparent 78%);filter:blur(7px);animation:spin 5s linear infinite;z-index:-1}
+.brand-mark img{width:35px;height:35px;object-fit:contain;position:relative;z-index:1;filter:drop-shadow(0 0 8px rgba(54,174,255,.7));animation:logoPulse 3.4s ease-in-out infinite}
+@keyframes brandOrbit{to{transform:rotate(405deg)}}@keyframes logoPulse{0%,100%{filter:drop-shadow(0 0 5px rgba(54,174,255,.45));transform:scale(1)}50%{filter:drop-shadow(0 0 14px rgba(93,240,229,.9));transform:scale(1.07)}}
+/* Direct contact actions */
+.quick-contact{position:fixed;right:22px;bottom:22px;z-index:80;display:flex;flex-direction:column;gap:10px}
+.quick-contact a{display:flex;align-items:center;gap:9px;min-width:138px;padding:12px 16px;border-radius:999px;font-size:13px;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(14px);transition:transform .25s,box-shadow .25s}
+.quick-contact a:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.quick-wa{background:linear-gradient(110deg,#087d57,#20c982);color:#fff}.quick-call{background:linear-gradient(110deg,#0876c9,#35c7df);color:#04111c}.quick-icon{width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18);font-size:16px}
+.contact-actions{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact-action-card{padding:28px;border-radius:16px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(17,32,54,.96),rgba(7,15,29,.98));box-shadow:0 18px 50px rgba(0,0,0,.18)}
+.contact-action-card h3{font:600 22px 'Space Grotesk';margin:4px 0 10px}.contact-action-card p{color:var(--muted);font-size:14px}.contact-action-card .btn{margin-top:10px}.phone-number{font:700 26px 'Space Grotesk';letter-spacing:.02em;color:#eaf8ff!important}
+.contact-meta{grid-column:1/-1;display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:13px;padding:18px 4px}
+@media(max-width:600px){.brand-mark{width:39px;height:39px;flex-basis:39px}.brand-mark img{width:30px;height:30px}.quick-contact{right:12px;bottom:12px;gap:8px}.quick-contact a{min-width:0;padding:10px 13px;font-size:12px}.contact-actions{grid-template-columns:1fr}.contact-meta{grid-column:auto;display:grid;gap:8px}}
+
+/* Enquiry form and responsive contact layout */
+.contact-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:42px;align-items:start}
+.enquiry-panel{padding:30px;border:1px solid rgba(73,184,255,.25);border-radius:18px;background:linear-gradient(145deg,rgba(17,32,54,.98),rgba(7,15,29,.98));box-shadow:0 22px 65px rgba(0,0,0,.28)}
+.enquiry-panel h3{font:600 27px 'Space Grotesk';margin:8px 0 22px}
+.form-row{display:grid;gap:7px}.form-row label{font-size:13px;color:#d7e8f8;font-weight:600}
+.form input,.form textarea,.form select{min-width:0}.form select{appearance:auto}.form input::placeholder,.form textarea::placeholder{color:#71849d}
+.form input:focus,.form textarea:focus,.form select:focus{outline:1px solid var(--cyan);border-color:var(--cyan);box-shadow:0 0 0 3px rgba(93,240,229,.09)}
+.submit-btn{width:100%;border:0;cursor:pointer;font:700 14px 'DM Sans';margin-top:5px}
+.form-note{font-size:12px;color:#91a7c0;margin:0}.direct-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.whatsapp-btn{background:linear-gradient(110deg,#087d57,#20c982);color:#fff;box-shadow:0 8px 30px #087d5733}
+.values-grid{width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.values-grid .card{width:100%;min-width:0;padding:30px;min-height:235px}
+.values-grid .card p{font-size:15px;line-height:1.75;overflow-wrap:break-word}
+@media(max-width:900px){.contact-layout{grid-template-columns:1fr;gap:28px}.values-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.enquiry-panel{padding:21px}.values-grid{grid-template-columns:1fr}.values-grid .card{min-height:0;padding:24px}.direct-actions{gap:9px}.direct-actions .btn{flex:1}}

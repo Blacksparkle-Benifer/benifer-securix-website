@@ -1,12 +1,10 @@
-BENIFER SECURIX WEBSITE REDESIGN
+BENIFER SECURIX - CINEMATIC MULTI-PAGE WEBSITE REDESIGN (V3)
 
-Static multi-page website for GitHub Pages.
 Pages: Home, About, Services, Solutions, Creative Studio, Training & Careers, Contact.
 
-Deployment: Upload the contents of this folder to the existing GitHub Pages repository root. Keep the existing CNAME file. Do not upload the ZIP itself as the website root.
+Contact details: +91 87543 14855 | benifersecurix@gmail.com
+The Contact page includes an enquiry form with name, email, phone, service required and requirement fields. Submitting the form opens WhatsApp with the enquiry details prefilled; the visitor must tap Send in WhatsApp to submit. Direct Call and WhatsApp buttons are also available.
 
-Contact form: FormSubmit is configured for benifersecurix@gmail.com and may require one-time email activation.
+The supplied Benifer shield logo is retained and animated. Founder photo is not displayed/included.
 
-The old signature image has been removed from this redesign. No scanned signature is displayed.
-
-Animations: CSS motion and scroll reveal are included, with reduced-motion accessibility support.
+Deploy: Upload the CONTENTS of this folder (not the enclosing folder) to the root of the GitHub Pages repository. Keep the CNAME file and assets folder.
